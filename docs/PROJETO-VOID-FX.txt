@@ -1,0 +1,1695 @@
+PROJETO — EPINOX VOID FX
+
+1. CONTEXTO DO PROJETO
+
+Estamos desenvolvendo um ecossistema de plugins profissionais de produção musical da marca EPINOX MUSIC, direcionado principalmente para Melodic Techno, Progressive House, Organic House, Deep House, Ambient, Sound Design e produção cinematográfica.
+
+Roadmap EPINOX
+
+- 01 — MOTION FX
+- 02 — TEXTURE FX
+- 03 — STUTTER FX
+- 04 — SHUTTER FX
+- 05 — PULSE FX
+- 06 — RISE FX
+- 07 — AURA LEAD
+- 08 — GRAVITY BASS
+- 09 — AETHER BRASS
+- 10 — VOID FX
+
+Nome: EPINOX VOID FX
+Categoria: Advanced Atmospheric Reverb
+Engine: EPINOX Atmospheric Reverb Engine
+Slogan: Beyond the Space
+
+O VOID FX será um processador de áudio especializado em reverberação atmosférica, espacialidade, texturas harmônicas e transformação sonora.
+
+Não queremos simplesmente desenvolver mais um plugin de reverb convencional.
+
+Queremos criar uma ferramenta capaz de transformar qualquer fonte sonora em uma experiência espacial, emocional e cinematográfica.
+
+2. CONCEITO E IDENTIDADE SONORA
+
+O VOID FX deverá combinar reverberação algorítmica, modulação, processamento harmônico, pitch shifting e síntese granular aplicada às caudas de reverberação.
+
+Referências de direção musical:
+
+- Afterlife.
+- Anyma.
+- Tale Of Us.
+- ARTBAT.
+- Adriatique.
+- Mind Against.
+- Massano.
+- RÜFÜS DU SOL.
+- Ben Böhmer.
+- Monolink.
+- Stephan Bodzin.
+- Música ambiente.
+- Trilha sonora cinematográfica.
+
+Essas referências deverão orientar a estética sonora, sem copiar algoritmos, presets, gravações ou interfaces proprietárias.
+
+O plugin deverá permitir criar:
+
+- Atmospheric Reverb.
+- Dark Reverb.
+- Infinite Reverb.
+- Shimmer Reverb.
+- Cinematic Reverb.
+- Reverse Reverb.
+- Granular Reverb.
+- Ambient Textures.
+- Ethereal Spaces.
+- Frozen Atmospheres.
+- Harmonic Clouds.
+- Deep Space.
+- Experimental Soundscapes.
+- Emotional Transitions.
+- Expansive Sound Design.
+
+O VOID FX deverá funcionar especialmente bem em:
+
+- Leads.
+- Brass.
+- Pads.
+- Vocais.
+- Plucks.
+- Arpeggios.
+- Percussões.
+- Pianos.
+- Sintetizadores.
+- Texturas.
+- Efeitos de transição.
+- Instrumentos acústicos.
+
+3. IDENTIDADE VISUAL
+
+Utilizar a imagem do mockup anexado como referência principal e obrigatória para a implementação da interface.
+
+Preservar:
+
+- Logo original EPINOX.
+- Arco lunar verde acima da logo.
+- Letra E composta por três traços independentes.
+- Ausência de raio na logo.
+- Fundo preto profundo.
+- Painéis em preto e cinza grafite.
+- Verde neon como destaque.
+- Tipografia futurista, elegante e minimalista.
+- Texturas minerais discretas nas extremidades.
+- Knobs circulares com indicadores luminosos.
+- Display central representando um buraco negro.
+- Curvas gráficas de processamento.
+- Medidores de áudio.
+- Acabamento premium e cinematográfico.
+
+A interface deverá transmitir profundidade, gravidade, expansão, espaço e movimento.
+
+Evitar aparência gamer, excesso de brilho e elementos decorativos que prejudiquem a legibilidade.
+
+Não redesenhar a logo EPINOX.
+
+4. HEADER — IDENTIDADE
+
+Seguir a organização apresentada no mockup.
+
+Lado esquerdo:
+
+ATMOSPHERIC REVERB ENGINE
+
+Centro:
+
+Logo EPINOX com arco lunar.
+
+VOID FX.
+
+Lado direito:
+
+BEYOND THE SPACE
+
+Manter consistência visual com todos os plugins do ecossistema EPINOX MUSIC.
+
+5. SPACE ENGINE — SETE MODOS PRINCIPAIS
+
+Criar sete modos especializados de reverberação.
+
+Cada modo deverá apresentar características sonoras próprias, utilizando diferentes topologias, configurações de difusão, modulação, feedback e processamento harmônico.
+
+Não utilizar apenas nomes diferentes para o mesmo comportamento sonoro.
+
+DARK SPACE
+
+Reverberação profunda, escura e atmosférica.
+
+Características:
+
+- Caudas densas.
+- Atenuação progressiva de frequências agudas.
+- Modulações lentas.
+- Profundidade estéreo.
+- Difusão elevada.
+- Texturas sombrias.
+- Reflexões suaves.
+
+Ideal para Melodic Techno, brass, leads e atmosferas noturnas.
+
+INFINITE
+
+Reverberação de longa duração, com possibilidade de sustentação contínua.
+
+Características:
+
+- Caudas extremamente longas.
+- Feedback controlado.
+- Evolução sonora.
+- Modulação interna.
+- Freeze.
+- Expansão atmosférica.
+
+Implementar um modo de sustentação contínua com controle de energia, evitando crescimento descontrolado do sinal.
+
+Ideal para drones, pads, breakdowns e atmosferas.
+
+SHIMMER
+
+Reverberação com processamento harmônico e transposição de pitch.
+
+Características:
+
+- Oitavas ascendentes.
+- Oitavas descendentes.
+- Intervalos harmônicos.
+- Pitch shifting integrado.
+- Camadas etéreas.
+- Feedback harmônico controlado.
+
+Ideal para leads emocionais, vocais, brass e texturas cinematográficas.
+
+BLACK HOLE
+
+Reverberação expansiva e experimental.
+
+Características:
+
+- Difusão extrema.
+- Modulação complexa.
+- Expansão temporal.
+- Caudas profundas.
+- Comportamento espacial não convencional.
+- Transformação progressiva do sinal.
+- Gravity Engine intensificado.
+
+Desenvolver algoritmo original, sem reproduzir produtos ou algoritmos proprietários existentes.
+
+CINEMATIC
+
+Reverberação especializada em grandes espaços cinematográficos.
+
+Características:
+
+- Grandes halls.
+- Reflexões iniciais controladas.
+- Profundidade tridimensional percebida.
+- Caudas amplas.
+- Densidade elevada.
+- Expansão estéreo.
+- Preservação dos transientes.
+
+Ideal para trilhas sonoras, brass épicos, sintetizadores e grandes atmosferas.
+
+REVERSE
+
+Reverberação reversa criativa.
+
+Características:
+
+- Crescimento progressivo.
+- Envelopes reversos.
+- Buffers de áudio.
+- Sincronização rítmica.
+- Transições atmosféricas.
+- Texturas ascendentes.
+
+Implementar processamento reverso em tempo real baseado em buffers.
+
+Não simular acesso a áudio futuro sem utilizar lookahead e latência apropriados.
+
+Comunicar corretamente a latência ao host quando necessário.
+
+ANALOG
+
+Reverberação quente, orgânica e musical.
+
+Características:
+
+- Saturação suave.
+- Modulação analógica.
+- Difusão natural.
+- Damping musical.
+- Texturas orgânicas.
+- Reflexões inspiradas em chambers, plates e halls.
+
+Ideal para vocais, pianos, sintetizadores, instrumentos acústicos e produções que necessitam de profundidade sem excesso de brilho.
+
+6. REVERB CORE ENGINE
+
+Desenvolver um núcleo de reverberação algorítmica de alta qualidade.
+
+Avaliar técnicas como:
+
+- Feedback Delay Networks — FDN.
+- All-pass Diffusion.
+- Modulated Delay Lines.
+- Early Reflection Networks.
+- Late Reverb Networks.
+- Multichannel Feedback Matrices.
+- Frequency Dependent Damping.
+- Stereo Decorrelation.
+- Energy Preserving Feedback Structures.
+
+A arquitetura deverá permitir diferentes topologias de reverberação dentro do mesmo plugin.
+
+Requisitos principais
+
+- Processamento estéreo real.
+- Caudas suaves.
+- Alta densidade de reflexões.
+- Baixa presença de ressonâncias metálicas indesejadas.
+- Modulação interna controlada.
+- Estabilidade em configurações extremas.
+- Baixo consumo de CPU.
+- Controle independente de reflexões iniciais e tardias.
+- Suavização de parâmetros.
+
+Priorizar qualidade sonora antes da implementação dos recursos experimentais.
+
+7. DECAY & SIZE ENGINE
+
+Seguir o painel apresentado no lado esquerdo do mockup.
+
+SIZE
+
+Controla a dimensão percebida do espaço.
+
+Intervalo sugerido: 0% a 100%.
+
+Deverá influenciar:
+
+- Comprimento das linhas de delay.
+- Distribuição das reflexões.
+- Sensação de distância.
+- Dimensão espacial.
+- Comportamento da difusão.
+
+DECAY
+
+Controla o tempo de reverberação.
+
+Intervalo sugerido:
+
+- 0,1 a 120 segundos.
+- Infinite Mode separado.
+
+Sempre que possível, relacionar o parâmetro ao tempo estimado de decaimento RT60.
+
+PRE-DELAY
+
+Controla o intervalo entre o sinal original e o início da reverberação.
+
+Intervalo sugerido: 0 a 500 ms.
+
+Disponibilizar:
+
+- Free Mode.
+- BPM Sync.
+- Divisões rítmicas.
+- Tercinas.
+- Valores pontuados.
+
+Recursos avançados
+
+- Early Reflections.
+- Late Reflections.
+- Reflection Balance.
+- Distance.
+- Room Shape.
+- Attack.
+- Damping.
+- Stereo Width.
+
+As configurações avançadas deverão permanecer em painéis secundários.
+
+8. DISPLAY CENTRAL — VOID SPACE VISUALIZER
+
+O display central será o principal elemento visual do VOID FX.
+
+Utilizar o conceito de um buraco negro tridimensional, cercado por partículas, ondas e órbitas luminosas verdes.
+
+O visualizador deverá reagir aos parâmetros reais do processamento.
+
+Comportamento visual
+
+- SIZE: altera a dimensão percebida do campo espacial.
+- DECAY: altera a persistência das partículas.
+- GRAVITY: modifica a curvatura e expansão das órbitas.
+- DENSITY: altera a concentração de partículas.
+- DIFFUSION: altera a dispersão visual.
+- MODULATION: modifica o movimento das órbitas.
+- SHIMMER: adiciona camadas luminosas harmônicas.
+- FREEZE: estabiliza a representação da atmosfera sustentada.
+- TEXTURE: adiciona partículas granulares.
+- DUCKING: representa a redução de intensidade da reverberação.
+
+Utilizar dados reais de amplitude, energia da cauda e estado dos parâmetros.
+
+O visualizador será uma representação artística do processamento, não uma simulação física exata de ondas sonoras ou de um buraco negro.
+
+Requisitos técnicos
+
+- Animações suaves.
+- Atualização independente da thread de áudio.
+- Controle de qualidade gráfica.
+- Modo de baixo consumo.
+- Possibilidade de desativar animações.
+- Suporte a diferentes resoluções.
+
+Não permitir que o processamento gráfico comprometa o desempenho do áudio.
+
+9. GRAVITY ENGINE — DIFERENCIAL EXCLUSIVO
+
+O Gravity Engine será um dos principais diferenciais do VOID FX.
+
+O objetivo é controlar a maneira como a reverberação se expande, se concentra e evolui ao longo do tempo.
+
+GRAVITY
+
+Intervalo: 0% a 100%.
+
+Em valores menores:
+
+- Espaços mais abertos.
+- Reflexões dispersas.
+- Menor concentração de energia.
+- Caudas mais leves.
+
+Em valores maiores:
+
+- Maior concentração espacial.
+- Caudas mais densas.
+- Sensação de profundidade.
+- Evolução harmônica.
+- Expansão atmosférica controlada.
+
+O parâmetro poderá controlar simultaneamente:
+
+- Feedback.
+- Delay Distribution.
+- Diffusion.
+- Density.
+- Modulation Depth.
+- Frequency Damping.
+- Stereo Decorrelation.
+- Temporal Envelope.
+
+Implementar curvas de resposta diferentes para cada Space Engine.
+
+O Gravity não deverá funcionar apenas como um segundo controle de Decay.
+
+Deverá modificar efetivamente o comportamento espacial e temporal da reverberação.
+
+Garantir estabilidade do feedback em todas as configurações.
+
+10. DENSITY ENGINE
+
+DENSITY
+
+Controla a concentração e distribuição temporal das reflexões.
+
+Intervalo: 0% a 100%.
+
+Em valores menores:
+
+- Reflexões mais perceptíveis.
+- Espaços mais transparentes.
+- Texturas esparsas.
+
+Em valores maiores:
+
+- Reflexões mais numerosas.
+- Caudas suaves.
+- Atmosferas densas.
+- Maior continuidade sonora.
+
+Implementar controle de densidade sem provocar saltos bruscos de volume.
+
+11. DIFFUSION ENGINE
+
+DIFFUSION
+
+Controla a dispersão das reflexões sonoras.
+
+Intervalo: 0% a 100%.
+
+Implementar:
+
+- All-pass Diffusion.
+- Input Diffusion.
+- Feedback Diffusion.
+- Stereo Diffusion.
+
+O parâmetro deverá permitir transições entre reverberações definidas e nuvens sonoras extremamente suaves.
+
+Evitar ressonâncias metálicas indesejadas e alterações excessivas de ganho.
+
+12. FREEZE ENGINE
+
+Criar um sistema de congelamento da atmosfera sonora.
+
+FREEZE
+
+Ao ser ativado, deverá sustentar a energia existente na rede de reverberação.
+
+Implementar:
+
+- Freeze On/Off.
+- Momentary Freeze.
+- Latch Freeze.
+- MIDI Trigger.
+- Automação pela DAW.
+- Freeze Fade In.
+- Freeze Fade Out.
+- Input Isolation.
+- Freeze Modulation.
+
+Modos sugeridos
+
+STATIC FREEZE
+
+Mantém a atmosfera relativamente estável.
+
+EVOLVING FREEZE
+
+Permite evolução através de modulações internas.
+
+HARMONIC FREEZE
+
+Permite transformação harmônica controlada da atmosfera congelada.
+
+GRANULAR FREEZE
+
+Permite processamento granular sobre o material sustentado.
+
+A implementação deverá impedir crescimento descontrolado da energia.
+
+Adicionar transições suaves ao ativar e desativar o Freeze.
+
+O plugin deverá possuir uma função CLEAR TAIL para limpar imediatamente ou suavemente a atmosfera acumulada.
+
+13. SHIMMER ENGINE
+
+Seguir o painel superior direito do mockup.
+
+Criar um sistema de pitch shifting integrado à reverberação.
+
+PITCH
+
+Disponibilizar intervalos sugeridos:
+
+- -24 semitons.
+- -12 semitons.
+- -7 semitons.
+- -5 semitons.
+- +5 semitons.
+- +7 semitons.
+- +12 semitons.
+- +19 semitons.
+- +24 semitons.
+
+Permitir ajuste personalizado entre -24 e +24 semitons.
+
+AMOUNT
+
+Controla a quantidade de sinal enviada ao processamento harmônico.
+
+Intervalo: 0% a 100%.
+
+TONE
+
+Controla as características tonais do sinal transposto.
+
+Intervalo: 0% a 100%.
+
+MIX
+
+Controla a proporção da camada Shimmer dentro do sinal reverberado.
+
+Intervalo: 0% a 100%.
+
+Recursos avançados
+
+- Dual Pitch.
+- Pitch Blend.
+- Shimmer Feedback.
+- Pitch Modulation.
+- Low Cut.
+- High Cut.
+- Stereo Spread.
+- Pitch Grain Size.
+- Harmonic Drift.
+
+Modos sugeridos
+
+- Ascending.
+- Descending.
+- Dual Octave.
+- Fifth Harmony.
+- Harmonic Cloud.
+- Ethereal.
+- Dark Shimmer.
+
+Implementar pitch shifting com técnicas apropriadas de janelas sobrepostas, granularização ou outras abordagens adequadas ao processamento em tempo real.
+
+Controlar rigorosamente o feedback harmônico para evitar acúmulo excessivo de energia e frequências agudas.
+
+14. DUCKING ENGINE
+
+Criar um sistema de ducking integrado à reverberação.
+
+O objetivo é preservar a definição do sinal original enquanto a atmosfera aparece nos espaços entre notas e frases.
+
+AMOUNT
+
+Intensidade da redução de ganho aplicada ao sinal reverberado.
+
+Intervalo: 0% a 100%.
+
+ATTACK
+
+Velocidade de início da redução.
+
+Intervalo sugerido: 0,1 a 200 ms.
+
+RELEASE
+
+Velocidade de recuperação da reverberação.
+
+Intervalo sugerido: 10 a 5.000 ms.
+
+Recursos avançados
+
+- Threshold.
+- Hold.
+- Ratio.
+- Knee.
+- Curve.
+- Detector Filter.
+- Peak Detection.
+- RMS Detection.
+- External Sidechain.
+
+Modos
+
+INTERNAL
+
+Utiliza o sinal original como referência.
+
+EXTERNAL
+
+Utiliza um sinal de sidechain externo, quando suportado pela DAW.
+
+SYNC
+
+Utiliza curvas de redução sincronizadas com o BPM.
+
+Adicionar visualização gráfica da curva e da redução de ganho real.
+
+O Ducking deverá atuar principalmente sobre o sinal Wet, preservando o sinal Dry.
+
+Ideal para:
+
+- Vocais.
+- Brass.
+- Leads.
+- Plucks.
+- Arpeggios.
+- Percussões.
+- Kick e basslines.
+
+15. EQUALIZER ENGINE
+
+Seguir o painel gráfico apresentado no mockup.
+
+Criar um equalizador dedicado ao sinal reverberado.
+
+LOW CUT
+
+Intervalo sugerido: 20 Hz a 2.000 Hz.
+
+LOW
+
+Low Shelf.
+
+Ganho sugerido: -18 a +18 dB.
+
+MID
+
+Filtro paramétrico.
+
+Ganho sugerido: -18 a +18 dB.
+
+HIGH
+
+High Shelf.
+
+Ganho sugerido: -18 a +18 dB.
+
+HIGH CUT
+
+Intervalo sugerido: 1 kHz a 20 kHz, respeitando o sample rate.
+
+Recursos avançados
+
+- Frequency.
+- Gain.
+- Q.
+- Filter Slope.
+- EQ Bypass.
+- Spectrum Analyzer.
+- Pre-Reverb EQ.
+- Post-Reverb EQ.
+
+Implementar editor gráfico interativo.
+
+Os pontos gráficos e os controles numéricos deverão compartilhar o mesmo estado.
+
+A curva apresentada deverá corresponder à resposta real dos filtros.
+
+O equalizador deverá processar o sinal Wet por padrão, sem alterar desnecessariamente o sinal Dry.
+
+16. SPACE MODULATION ENGINE
+
+Criar um sistema de modulação especializado no movimento interno da reverberação.
+
+Seguir o painel MODULATION apresentado na parte inferior esquerda do mockup.
+
+RATE
+
+Controla a velocidade da modulação.
+
+Intervalo sugerido: 0,01 a 20 Hz.
+
+DEPTH
+
+Controla a intensidade da modulação.
+
+Intervalo: 0% a 100%.
+
+Formas de onda
+
+- Sine.
+- Triangle.
+- Saw.
+- Random.
+- Sample & Hold.
+- Smooth Random.
+- Custom.
+
+Modos de movimento
+
+SLOW ORBIT
+
+Movimento espacial lento e circular.
+
+DEEP MOTION
+
+Modulação profunda e atmosférica.
+
+PULSATING SPACE
+
+Movimento rítmico sincronizado.
+
+DRIFT
+
+Variações orgânicas e suaves.
+
+CHAOS
+
+Modulação experimental controlada.
+
+STEREO ORBIT
+
+Movimento diferenciado entre os canais esquerdo e direito.
+
+Destinos de modulação
+
+- Delay Line Length.
+- Diffusion.
+- Density.
+- Gravity.
+- Stereo Width.
+- Shimmer Pitch.
+- Filter Cutoff.
+- Texture Amount.
+
+Implementar interpolação adequada das linhas de delay para evitar clicks e artefatos excessivos.
+
+Permitir sincronização com BPM.
+
+Corrigir eventuais erros de nomenclatura presentes no mockup, utilizando RATE e DEPTH.
+
+17. GRANULAR TEXTURE ENGINE
+
+O Texture Engine será responsável por transformar a reverberação em partículas e nuvens sonoras.
+
+Seguir o painel TEXTURE apresentado na parte inferior central do mockup.
+
+AMOUNT
+
+Controla a intensidade do processamento granular.
+
+Intervalo: 0% a 100%.
+
+GRAIN
+
+Controla a duração dos grãos.
+
+Intervalo sugerido: 5 a 1.000 ms.
+
+SPREAD
+
+Controla a distribuição temporal e estéreo dos grãos.
+
+Intervalo: 0% a 100%.
+
+Recursos avançados
+
+- Grain Density.
+- Grain Pitch.
+- Pitch Randomization.
+- Grain Position.
+- Position Randomization.
+- Grain Envelope.
+- Reverse Probability.
+- Grain Feedback.
+- Stereo Randomization.
+- Grain Freeze.
+
+Modos de textura
+
+GRANULAR CLOUD
+
+Nuvens suaves e expansivas.
+
+COSMIC DUST
+
+Partículas pequenas e dispersas.
+
+FROZEN PARTICLES
+
+Texturas sustentadas.
+
+REVERSE CLOUD
+
+Partículas reproduzidas em sentido reverso.
+
+HARMONIC DUST
+
+Partículas com transposição harmônica.
+
+DARK MATTER
+
+Texturas densas e escuras.
+
+ETHEREAL SPACE
+
+Texturas suaves e atmosféricas.
+
+Implementar buffers circulares, janelas de amplitude e sobreposição adequada dos grãos.
+
+Pré-alocar os buffers e limitar a quantidade de grãos simultâneos para controlar o consumo de CPU.
+
+Reaproveitar componentes compatíveis do EPINOX TEXTURE FX, caso seu código esteja disponível.
+
+18. STEREO SPACE ENGINE
+
+Criar um sistema dedicado ao gerenciamento da imagem estéreo.
+
+WIDTH
+
+Intervalo sugerido: 0% a 200%.
+
+Controles adicionais
+
+- Stereo Spread.
+- Mid/Side Balance.
+- Stereo Rotation.
+- Crossfeed.
+- Left/Right Balance.
+- Mono Compatibility.
+- Low Frequency Width.
+
+Permitir manter frequências graves centralizadas enquanto as frequências superiores se expandem.
+
+Adicionar medidor de correlação estéreo em painel avançado.
+
+O plugin deverá criar sensação de profundidade e largura sem depender exclusivamente de inversão de fase.
+
+Não apresentar o processamento como áudio binaural ou espacial multicanal sem implementar e validar essas funcionalidades.
+
+19. REVERSE ENGINE
+
+Criar um módulo especializado em reverberações e texturas reversas.
+
+Controles
+
+- Reverse Time.
+- Reverse Amount.
+- Fade In.
+- Fade Out.
+- Envelope Curve.
+- Sync.
+- Feedback.
+- Mix.
+
+Divisões rítmicas
+
+- 1/16.
+- 1/8.
+- 1/4.
+- 1/2.
+- 1 Bar.
+- 2 Bars.
+- Triplets.
+- Dotted.
+
+Implementar buffers reversos com crossfade.
+
+Prever dois modos:
+
+REAL-TIME REVERSE
+
+Processamento de segmentos de áudio previamente recebidos.
+
+LOOKAHEAD REVERSE
+
+Processamento com latência declarada ao host.
+
+Garantir comportamento consistente em mudanças de BPM e transporte da DAW.
+
+Reaproveitar componentes compatíveis do RISE FX e TEXTURE FX, quando disponíveis.
+
+20. ANALOG COLOR ENGINE
+
+Criar um módulo opcional de coloração harmônica da reverberação.
+
+Modos sugeridos
+
+- Clean.
+- Warm.
+- Tape.
+- Tube.
+- Dark Analog.
+- Soft Saturation.
+
+Controles
+
+- Drive.
+- Warmth.
+- Tone.
+- Mix.
+- Output Compensation.
+
+O processamento deverá adicionar personalidade sem comprometer excessivamente a dinâmica e a definição do sinal.
+
+Implementar oversampling quando necessário.
+
+O modo Clean deverá permitir processamento sem saturação adicional.
+
+21. MIX ENGINE
+
+Seguir o knob MIX apresentado na região central inferior do mockup.
+
+MIX
+
+Controla a proporção entre sinal original e sinal processado.
+
+Intervalo: 0% a 100%.
+
+Implementar:
+
+- Dry/Wet Mix.
+- Equal Power Mixing, quando apropriado.
+- Linear Mixing.
+- Gain Compensation.
+- Wet Solo.
+- Dry Solo.
+- Kill Dry.
+
+INSERT MODE
+
+Permite utilizar o plugin diretamente em uma faixa.
+
+SEND MODE
+
+Permite utilizar o plugin em canais auxiliares, com saída totalmente Wet.
+
+Garantir alinhamento temporal adequado entre os sinais Dry e Wet quando houver latência adicional de processamento.
+
+O plugin deverá preservar corretamente o sinal original quando o Mix estiver em 0%.
+
+22. INPUT & OUTPUT ENGINE
+
+Seguir o painel OUTPUT apresentado no mockup.
+
+INPUT
+
+Adicionar controle de ganho de entrada em painel compacto ou avançado.
+
+Intervalo sugerido: -24 a +24 dB.
+
+OUTPUT
+
+Controle global de ganho de saída.
+
+Intervalo sugerido: -24 a +12 dB.
+
+Medidores
+
+- Input Level.
+- Output Level.
+- Wet Level.
+- Peak Meter.
+- Clipping Indicator.
+- Gain Reduction.
+
+Recursos adicionais
+
+- Output Protection.
+- Soft Clip opcional.
+- Limiter opcional.
+- Bypass.
+- Tail Bypass.
+- Clear Tail.
+
+A proteção de saída deverá evitar instabilidades sem alterar desnecessariamente o comportamento dinâmico do plugin.
+
+23. CONTROLES RÁPIDOS
+
+Seguir os cinco botões apresentados abaixo do visualizador central.
+
+GRAVITY
+
+Ativa ou desativa o comportamento adicional do Gravity Engine.
+
+FREEZE
+
+Congela ou libera a atmosfera sonora.
+
+DUCKING
+
+Ativa ou desativa o Ducking Engine.
+
+SHIMMER
+
+Ativa ou desativa o processamento harmônico.
+
+TEXTURE
+
+Ativa ou desativa o processamento granular.
+
+Cada botão deverá apresentar feedback visual correspondente ao estado real do módulo.
+
+Implementar transições suaves ao ativar e desativar os módulos.
+
+Todos os controles relevantes deverão ser automatizáveis pela DAW.
+
+24. A/B COMPARISON ENGINE
+
+Implementar o sistema A/B apresentado na parte inferior esquerda do mockup.
+
+A
+
+Armazena uma configuração completa de parâmetros.
+
+B
+
+Armazena uma segunda configuração completa.
+
+Funcionalidades:
+
+- Alternar entre A e B.
+- Copy A to B.
+- Copy B to A.
+- Reset A.
+- Reset B.
+
+Implementar transições seguras entre configurações.
+
+Evitar clicks, alterações abruptas de feedback e instabilidades ao alternar parâmetros.
+
+As caudas de reverberação deverão possuir comportamento definido durante a comparação.
+
+Não exigir duplicação integral do processamento DSP quando uma estratégia mais eficiente for suficiente.
+
+25. AS SETE FAMÍLIAS SONORAS DO VOID FX
+
+Organizar a biblioteca de presets em sete famílias principais.
+
+VOID DARK
+
+- Dark Horizon.
+- Black Atmosphere.
+- Midnight Space.
+- Shadow Frequency.
+- Deep Eclipse.
+- Silent Universe.
+- Dark Matter.
+- Lost in Space.
+
+VOID INFINITE
+
+- Endless Space.
+- Eternal Frequency.
+- Infinite Horizon.
+- Frozen Universe.
+- Beyond Time.
+- Endless Emotion.
+- Eternal Orbit.
+- Infinite Soul.
+
+VOID SHIMMER
+
+- Lunar Light.
+- Celestial Bloom.
+- Angelic Frequency.
+- Ethereal Soul.
+- Cosmic Harmony.
+- Ascending Light.
+- Beyond the Stars.
+- Harmonic Heaven.
+
+VOID BLACK HOLE
+
+- Event Horizon.
+- Singular Space.
+- Gravity Collapse.
+- Beyond Gravity.
+- Cosmic Abyss.
+- Dark Singularity.
+- Infinite Mass.
+- Lost Dimension.
+
+VOID CINEMATIC
+
+- Lunar Space.
+- Cinematic Horizon.
+- Epic Atmosphere.
+- Beyond the Earth.
+- Celestial Hall.
+- Infinite Cinema.
+- Cosmic Cathedral.
+- Ascension Space.
+
+VOID REVERSE
+
+- Reverse Gravity.
+- Time Reversal.
+- Before the Silence.
+- Backward Universe.
+- Reverse Eclipse.
+- Rising Atmosphere.
+- Temporal Shift.
+- Reversed Emotion.
+
+VOID ANALOG
+
+- Warm Space.
+- Analog Soul.
+- Vintage Hall.
+- Organic Atmosphere.
+- Tape Dreams.
+- Warm Horizon.
+- Velvet Space.
+- Analog Depth.
+
+Essas famílias deverão representar diferentes identidades sonoras dentro do mesmo plugin.
+
+26. PRESET ENGINE
+
+Criar um sistema completo de gerenciamento de presets.
+
+Funcionalidades:
+
+- Preset anterior e próximo.
+- Navegação por categorias.
+- Busca por nome.
+- Favoritos.
+- Save.
+- Save As.
+- Duplicate.
+- Rename.
+- Delete.
+- Reset.
+- Factory Presets.
+- User Presets.
+- Import.
+- Export.
+
+Categorias sugeridas:
+
+- Dark.
+- Infinite.
+- Shimmer.
+- Black Hole.
+- Cinematic.
+- Reverse.
+- Analog.
+- Granular.
+- Vocal.
+- Brass.
+- Lead.
+- Pad.
+- Pluck.
+- Drums.
+- Ambient.
+- Experimental.
+
+Meta comercial futura: 100 a 200 presets originais e validados musicalmente.
+
+A primeira versão deverá priorizar uma biblioteca menor e de alta qualidade.
+
+Preset inicial — Epinox Default
+
+Configuração sugerida:
+
+- Space Engine: Analog.
+- Size: 40%.
+- Decay: 2,5 segundos.
+- Pre-Delay: 20 ms.
+- Gravity: 0%.
+- Density: 60%.
+- Diffusion: 70%.
+- Modulation: 10%.
+- Shimmer: desativado.
+- Freeze: desativado.
+- Texture: desativado.
+- Ducking: desativado.
+- Mix: 25%.
+- Output: 0 dB.
+
+Preset de demonstração — Lunar Space
+
+Utilizar os valores do mockup como referência inicial:
+
+- Space Engine: Dark Space.
+- Size: 82%.
+- Decay: 7,80 segundos.
+- Pre-Delay: 24 ms.
+- Gravity: 68%.
+- Density: 56%.
+- Diffusion: 78%.
+- Modulation: 24%.
+- Mix: 42%.
+- Shimmer Pitch: +12 semitons.
+- Shimmer Amount: 36%.
+- Shimmer Tone: 68%.
+- Shimmer Mix: 28%.
+- Ducking Amount: 62%.
+- Ducking Attack: 10 ms.
+- Ducking Release: 320 ms.
+- Low Cut: 120 Hz.
+- Low: -2 dB.
+- Mid: -3,5 dB.
+- High: +4 dB.
+- High Cut: 16 kHz.
+- Modulation Mode: Slow Orbit.
+- Modulation Rate: 0,18 Hz.
+- Modulation Depth: 48%.
+- Texture Mode: Granular Cloud.
+- Texture Amount: 32%.
+- Grain Size: 420 ms.
+- Texture Spread: 76%.
+
+Esses valores deverão ser ajustados durante a validação sonora.
+
+O preset Lunar Space deverá representar a assinatura atmosférica do VOID FX.
+
+Cada preset deverá armazenar todos os parâmetros, estados dos módulos e configurações avançadas.
+
+27. ARQUITETURA TÉCNICA
+
+Utilizar preferencialmente:
+
+- C++.
+- JUCE Framework.
+- CMake.
+- VST3 Audio Effect.
+- Standalone para testes.
+
+Prever compatibilidade futura com:
+
+- AU para macOS.
+- CLAP, mediante avaliação técnica.
+
+Diferentemente do AURA LEAD, GRAVITY BASS e AETHER BRASS, o VOID FX deverá ser configurado como processador de áudio, e não como instrumento virtual.
+
+Implementar entrada e saída estéreo, com suporte a entrada mono quando apropriado.
+
+Prever barramento auxiliar de sidechain externo.
+
+Estrutura modular sugerida
+
+- PluginProcessor.
+- PluginEditor.
+- ReverbEngine.
+- SpaceModeManager.
+- FeedbackDelayNetwork.
+- DelayLineEngine.
+- EarlyReflectionEngine.
+- LateReverbEngine.
+- DiffusionEngine.
+- DensityEngine.
+- GravityEngine.
+- DampingEngine.
+- FreezeEngine.
+- ShimmerEngine.
+- PitchShiftEngine.
+- HarmonicEngine.
+- DuckingEngine.
+- EnvelopeFollower.
+- SidechainEngine.
+- EqualizerEngine.
+- FilterEngine.
+- ModulationEngine.
+- LFOEngine.
+- GranularTextureEngine.
+- GrainManager.
+- ReverseEngine.
+- AnalogColorEngine.
+- StereoSpaceEngine.
+- DryWetMixer.
+- InputOutputEngine.
+- OutputProtection.
+- ABComparisonManager.
+- PresetManager.
+- ParameterManager.
+- SpaceVisualizer.
+- ParticleRenderer.
+- SpectrumAnalyzer.
+- EQDisplay.
+- DuckingDisplay.
+- ModulationDisplay.
+- TextureDisplay.
+- CustomLookAndFeel.
+- UIComponents.
+- Assets.
+
+Utilizar AudioProcessorValueTreeState para gerenciamento de parâmetros automatizáveis e persistência de estado.
+
+Manter identificadores de parâmetros estáveis.
+
+Separar completamente o processamento DSP da interface gráfica.
+
+Reaproveitar componentes compatíveis dos projetos anteriores da EPINOX quando disponíveis.
+
+Não modificar os projetos anteriores sem autorização.
+
+28. FLUXO DE PROCESSAMENTO
+
+Estrutura inicial sugerida:
+
+1. Recepção do áudio.
+2. Processamento do Input Gain.
+3. Separação dos caminhos Dry e Wet.
+4. Processamento do Pre-Reverb EQ, quando ativado.
+5. Processamento do Pre-Delay.
+6. Processamento das reflexões iniciais.
+7. Processamento da difusão de entrada.
+8. Seleção da topologia Space Engine.
+9. Processamento da rede principal de reverberação.
+10. Aplicação do Gravity Engine.
+11. Processamento de Density e Diffusion.
+12. Aplicação do Damping.
+13. Processamento da modulação interna.
+14. Processamento do Freeze Engine.
+15. Processamento do Shimmer.
+16. Processamento do feedback harmônico controlado.
+17. Processamento do Granular Texture Engine.
+18. Processamento Reverse, quando selecionado.
+19. Processamento do Analog Color Engine.
+20. Processamento do Stereo Space Engine.
+21. Processamento do Post-Reverb EQ.
+22. Aplicação do Ducking ao sinal Wet.
+23. Compensação de latência entre os caminhos, quando necessária.
+24. Processamento Dry/Wet.
+25. Aplicação do Output Gain.
+26. Proteção de saída.
+27. Atualização dos medidores e visualizadores.
+
+Os módulos internos de feedback, Freeze, Shimmer, Gravity e modulação deverão ser integrados corretamente à topologia de reverberação.
+
+Não implementar esses módulos simplesmente como uma sequência de efeitos independentes quando sua função exigir processamento dentro da rede de feedback.
+
+A ordem poderá ser ajustada tecnicamente, desde que as alterações sejam justificadas.
+
+29. QUALIDADE SONORA E DESEMPENHO
+
+O VOID FX deverá apresentar:
+
+- Caudas suaves e naturais.
+- Profundidade atmosférica.
+- Alta densidade de reflexões.
+- Processamento estéreo real.
+- Estabilidade de feedback.
+- Modulação suave.
+- Controle de ressonâncias.
+- Compatibilidade mono.
+- Baixo consumo de CPU.
+- Suavização de parâmetros.
+- Prevenção de clicks e pops.
+- Proteção contra NaN e valores infinitos.
+- Gerenciamento de denormals.
+- Controle de clipping.
+- Compensação de latência, quando necessária.
+- Compatibilidade com diferentes sample rates.
+- Compatibilidade com diferentes tamanhos de buffer.
+- Compatibilidade com renderização offline.
+- Persistência completa do estado.
+- Comunicação adequada da duração das caudas ao host.
+
+Não realizar:
+
+- Alocações de memória na thread de áudio.
+- Operações de arquivos na thread de áudio.
+- Bloqueios de mutex na thread de áudio.
+- Processamento gráfico na thread de áudio.
+- Alterações abruptas de buffers durante o processamento.
+
+Pré-alocar linhas de delay, buffers granulares e buffers de processamento reverso.
+
+Implementar suavização e crossfades durante mudanças de topologia e parâmetros sensíveis.
+
+Criar mecanismos de proteção contra feedback instável, especialmente nos modos Infinite, Freeze, Shimmer e Black Hole.
+
+30. QUALITY ENGINE
+
+Prever três níveis de qualidade.
+
+ECO
+
+- Menor quantidade de linhas de delay.
+- Menor quantidade de grãos simultâneos.
+- Visualizador simplificado.
+- Menor custo de processamento.
+
+HIGH
+
+- Maior densidade.
+- Modulação aprimorada.
+- Pitch shifting de maior qualidade.
+- Processamento granular mais detalhado.
+
+ULTRA
+
+- Maior complexidade de reverberação.
+- Maior quantidade de reflexões.
+- Processamento harmônico avançado.
+- Oversampling seletivo.
+- Maior qualidade de interpolação.
+
+Validar o impacto real de cada modo sobre qualidade sonora, latência e CPU.
+
+Não alterar silenciosamente a qualidade durante a reprodução ou renderização.
+
+31. EXPERIÊNCIA DO USUÁRIO
+
+Implementar:
+
+- Tooltips explicativos.
+- Ajuste fino dos knobs.
+- Reset por duplo clique.
+- Valores numéricos editáveis.
+- Feedback visual dos módulos.
+- Redimensionamento proporcional.
+- Suporte a telas de alta resolução.
+- Navegação intuitiva.
+- Painéis secundários para recursos avançados.
+- Automação pela DAW.
+- MIDI Learn, quando apropriado.
+- Comparação A/B.
+- Gerenciamento de presets.
+- Controle de qualidade gráfica.
+- Bypass individual dos módulos.
+
+O produtor deverá conseguir criar uma atmosfera profissional rapidamente utilizando principalmente:
+
+- Space Engine.
+- Size.
+- Decay.
+- Gravity.
+- Mix.
+
+Os recursos avançados deverão estar disponíveis sem comprometer a simplicidade da interface principal.
+
+32. ETAPAS DE DESENVOLVIMENTO
+
+FASE 1 — Fundação
+
+- Estrutura JUCE.
+- Configuração CMake.
+- VST3 Audio Effect.
+- Entrada e saída estéreo.
+- AudioProcessorValueTreeState.
+- Input Gain.
+- Output Gain.
+- Dry/Wet Mix.
+- Bypass.
+
+FASE 2 — Reverb Core
+
+- Feedback Delay Network.
+- Delay Lines.
+- Early Reflections.
+- Late Reverb.
+- Size.
+- Decay.
+- Pre-Delay.
+- Density.
+- Diffusion.
+- Damping.
+
+FASE 3 — Space Engine
+
+- Dark Space.
+- Analog.
+- Cinematic.
+- Black Hole.
+- Infinite.
+- Shimmer.
+- Reverse.
+
+Implementar e validar cada modo individualmente.
+
+FASE 4 — Identidade sonora
+
+- Gravity Engine.
+- Freeze Engine.
+- Space Modulation.
+- Stereo Space Engine.
+- Clear Tail.
+- Proteção de feedback.
+
+FASE 5 — Processamento harmônico
+
+- Pitch Shift Engine.
+- Shimmer Engine.
+- Harmonic Feedback.
+- Dual Pitch.
+- Analog Color Engine.
+
+FASE 6 — Processamento criativo
+
+- Granular Texture Engine.
+- Grain Manager.
+- Reverse Engine.
+- BPM Sync.
+- Texturas atmosféricas.
+
+FASE 7 — Controle e mixagem
+
+- Ducking Engine.
+- External Sidechain.
+- Equalizer Engine.
+- Spectrum Analyzer.
+- Stereo Width.
+- Output Protection.
+- A/B Comparison.
+
+FASE 8 — Interface gráfica
+
+- Implementação fiel ao mockup.
+- Logo original EPINOX.
+- Space Visualizer.
+- Buraco negro tridimensional.
+- Particle Renderer.
+- Knobs personalizados.
+- Equalizador interativo.
+- Ducking Display.
+- Modulation Display.
+- Texture Display.
+- Medidores.
+- Painéis avançados.
+
+FASE 9 — Sound Design
+
+- VOID DARK.
+- VOID INFINITE.
+- VOID SHIMMER.
+- VOID BLACK HOLE.
+- VOID CINEMATIC.
+- VOID REVERSE.
+- VOID ANALOG.
+- Factory Presets.
+- User Presets.
+- Preset Lunar Space.
+- Padronização de níveis.
+- Validação musical.
+
+FASE 10 — Validação
+
+- Testes de estabilidade.
+- Testes de feedback.
+- Testes de Decay.
+- Testes de Freeze.
+- Testes de Gravity.
+- Testes de Shimmer.
+- Testes de Ducking.
+- Testes de processamento granular.
+- Testes de processamento reverso.
+- Testes de compatibilidade mono.
+- Testes de automação.
+- Testes de CPU.
+- Testes de latência.
+- Testes de persistência.
+- Testes de renderização offline.
+- Validação VST3.
+- Testes nas principais DAWs.
+
+33. CRITÉRIOS DE ACEITAÇÃO
+
+O projeto deverá ser considerado funcional somente quando:
+
+- Compilar sem erros.
+- Ser reconhecido pela DAW como efeito de áudio.
+- Receber e processar áudio corretamente.
+- Possuir reverberação estéreo funcional.
+- Apresentar diferenças sonoras reais entre os sete Space Engines.
+- Possuir Size, Decay e Pre-Delay funcionais.
+- Possuir Gravity Engine funcional.
+- Possuir Freeze Engine estável.
+- Possuir Shimmer Engine funcional.
+- Possuir Ducking Engine funcional.
+- Possuir Equalizer Engine funcional.
+- Possuir Granular Texture Engine funcional.
+- Possuir Reverse Engine funcional.
+- Responder corretamente à automação.
+- Salvar e restaurar presets.
+- Restaurar o estado ao reabrir uma sessão.
+- Possuir controle de ganho adequado.
+- Não apresentar crescimento descontrolado de feedback.
+- Não apresentar clicks excessivos.
+- Possuir interface funcional e fiel ao mockup.
+- Apresentar consumo de CPU mensurado e documentado.
+
+Validar adicionalmente:
+
+- Resposta ao impulso.
+- Tempo de decaimento.
+- Distribuição das reflexões.
+- Comportamento espectral das caudas.
+- Estabilidade com sinais contínuos.
+- Estabilidade com silêncio prolongado.
+- Comportamento durante mudanças de BPM.
+- Comportamento durante mudanças de sample rate.
+- Comportamento em diferentes tamanhos de buffer.
+- Comportamento do Freeze em períodos prolongados.
+- Precisão do pitch shifting.
+- Latência declarada ao host.
+- Alinhamento Dry/Wet.
+- Comportamento do Bypass e das caudas.
+
+Não considerar o projeto concluído apenas porque a interface gráfica está pronta.
+
+34. INSTRUÇÕES FINAIS PARA O DESENVOLVIMENTO
+
+Antes de iniciar a implementação, apresentar:
+
+1. Arquitetura técnica completa.
+2. Estrutura de pastas e arquivos.
+3. Fluxograma de processamento.
+4. Estratégia do Reverb Core Engine.
+5. Topologia da Feedback Delay Network.
+6. Estratégia dos sete Space Engines.
+7. Funcionamento do Gravity Engine.
+8. Funcionamento do Freeze Engine.
+9. Funcionamento do Shimmer Engine.
+10. Estratégia de pitch shifting.
+11. Funcionamento do Ducking Engine.
+12. Funcionamento do Granular Texture Engine.
+13. Funcionamento do Reverse Engine.
+14. Estratégia de controle de feedback.
+15. Estratégia de gerenciamento de latência.
+16. Arquitetura do visualizador central.
+17. Lista completa de parâmetros e intervalos.
+18. Estratégia de otimização de CPU.
+19. Dependências necessárias.
+20. Plano de desenvolvimento incremental.
+21. Instruções de compilação.
+22. Plano de testes.
+23. Critérios de aceitação.
+
+Após apresentar a estrutura, iniciar o desenvolvimento por etapas, entregando arquivos completos e funcionais.
+
+Não criar apenas um mockup estático.
+
+Não criar controles decorativos sem processamento correspondente.
+
+Não inventar APIs ou dependências inexistentes.
+
+Não declarar funcionalidades como concluídas sem implementação e validação.
+
+Não modificar a identidade visual da EPINOX.
+
+Não copiar interfaces, presets ou algoritmos proprietários de outros plugins.
+
+Não tentar implementar todos os recursos avançados simultaneamente antes de validar o núcleo de reverberação.
+
+Priorizar inicialmente:
+
+- Reverb Core Engine.
+- Dark Space.
+- Analog.
+- Cinematic.
+- Gravity Engine.
+- Freeze Engine.
+- Shimmer Engine.
+- Ducking Engine.
+
+Esses módulos deverão estabelecer a assinatura sonora do VOID FX antes da implementação dos recursos experimentais mais complexos.
+
+O objetivo final é desenvolver um plugin de reverberação profissional, com potencial comercial internacional, identidade sonora própria e capacidade de transformar frequências em atmosferas emocionais e cinematográficas.
+
+O VOID FX deverá representar a imensidão, o mistério, a profundidade e a expansão do universo EPINOX.
+
+---
+
+EPINOX MUSIC
+
+VOID FX
+
+ATMOSPHERIC REVERB ENGINE
+
+BEYOND THE SPACE
+
+Where sound becomes infinity.
