@@ -109,7 +109,7 @@ jobs:
           cp -R "$(find build -type d -name 'EPINOX VOID FX.component' -path '*Release*' | head -1)" ~/Library/Audio/Plug-Ins/Components/
           killall -9 AudioComponentRegistrar 2>/dev/null || true
           sleep 3
-          auval -v aufx EVfx Epnx
+          auval -v aumf EVfx Epnx
       - name: pluginval (VST3, nivel 5) - informativo
         continue-on-error: true
         run: |
